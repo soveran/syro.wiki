@@ -14,3 +14,10 @@ Check the [website][syro] for more information, and follow the
 [rum]: http://github.com/chneukirchen/rum
 [syro]: http://soveran.github.io/syro/
 [tutorial]: http://files.soveran.com/syro/
+
+## Frameworks using Syro
+
+Syro can be used standalone or as a building block for
+web frameworks. Here are some projects based on Syro:
+
+- [Tynn][http://tynn.xyz/]
