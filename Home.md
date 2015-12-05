@@ -20,4 +20,4 @@ Check the [website][syro] for more information, and follow the
 Syro can be used standalone or as a building block for
 web frameworks. Here are some projects based on Syro:
 
-- [Tynn](http://tynn.xyz/)
+- [Tynn](http://tynn.xyz/) - Extends Syro through a collection of plugins and middleware.
