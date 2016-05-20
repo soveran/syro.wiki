@@ -21,4 +21,3 @@ Syro can be used standalone or as a building block for
 web frameworks. Here are some projects based on Syro:
 
 - [Satz](https://github.com/syro/satz) - Framework for JSON microservices.
-- [Tynn](http://tynn.xyz/) - Extends Syro through a collection of plugins and middleware.
